@@ -4,7 +4,36 @@ import StoryCard from "@/components/StoryCard";
 
 export const metadata = {
   title: "Success Stories | Arogya Bandhan Foundation",
-  description: "Read real stories of hope, health recovery, and community resilience made possible by Arogya Bandhan Foundation supporters.",
+  description:
+    "Read real stories of hope, health recovery, and community resilience enabled by Arogya Bandhan Foundation. Stories of lives changed through free medical care, education, and social support in Bihar.",
+  keywords: [
+    "NGO Success Stories Bihar",
+    "Healthcare Success Stories India",
+    "Community Impact Stories Bihar",
+    "Arogya Bandhan Foundation Stories",
+  ],
+  alternates: { canonical: "/success-stories" },
+  openGraph: {
+    title: "Success Stories | Arogya Bandhan Foundation",
+    description:
+      "Real stories of lives changed through free health camps, food support, education, and welfare by Arogya Bandhan Foundation.",
+    url: "/success-stories",
+    type: "website",
+    images: [
+      {
+        url: "/images/hero_healthcare.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Success Stories — Arogya Bandhan Foundation Bihar India",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Success Stories | Arogya Bandhan Foundation",
+    description: "Real community impact stories from Bihar — health, food, education & welfare.",
+    images: ["/images/hero_healthcare.jpg"],
+  },
 };
 
 export const dynamic = "force-dynamic";

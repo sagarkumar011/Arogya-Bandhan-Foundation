@@ -2,7 +2,10 @@ import React from "react";
 
 export const metadata = {
   title: "Terms & Conditions | Arogya Bandhan Foundation",
-  description: "Terms and conditions governing the use of Arogya Bandhan Foundation digital platforms and services.",
+  description:
+    "Terms and conditions governing the use of Arogya Bandhan Foundation's digital platforms, donation services, and community participation.",
+  alternates: { canonical: "/terms-and-conditions" },
+  robots: { index: true, follow: false },
 };
 
 export default function TermsPage() {

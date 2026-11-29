@@ -2,7 +2,10 @@ import React from "react";
 
 export const metadata = {
   title: "Privacy Policy | Arogya Bandhan Foundation",
-  description: "Official Privacy Policy of Arogya Bandhan Foundation governing data collection, donor confidentiality, and security.",
+  description:
+    "Official Privacy Policy of Arogya Bandhan Foundation governing donor data collection, beneficiary confidentiality, cookie usage, and digital security practices.",
+  alternates: { canonical: "/privacy-policy" },
+  robots: { index: true, follow: false },
 };
 
 export default function PrivacyPolicyPage() {

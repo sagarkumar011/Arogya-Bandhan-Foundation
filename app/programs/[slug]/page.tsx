@@ -15,9 +15,32 @@ export async function generateMetadata({
       title: "Program Focus | Arogya Bandhan Foundation",
     };
   }
+  const title = `${program.title} | Arogya Bandhan Foundation`;
+  const description = program.description || `Learn about the ${program.title} program by Arogya Bandhan Foundation.`;
   return {
-    title: `${program.title} | Arogya Bandhan Foundation`,
-    description: program.description,
+    title,
+    description,
+    alternates: { canonical: `/programs/${params.slug}` },
+    openGraph: {
+      title,
+      description,
+      url: `/programs/${params.slug}`,
+      type: "website",
+      images: [
+        {
+          url: "/images/hero_healthcare.jpg",
+          width: 1200,
+          height: 630,
+          alt: `${program.title} — Arogya Bandhan Foundation Program`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: ["/images/hero_healthcare.jpg"],
+    },
   };
 }
 

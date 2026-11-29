@@ -22,7 +22,37 @@ import {
 export const metadata = {
   title: "About Us | Arogya Bandhan Foundation",
   description:
-    "Learn about Arogya Bandhan Foundation, an Indian social welfare trust dedicated to community service, food distribution, mass marriages, child welfare, education, and health camps.",
+    "Learn about Arogya Bandhan Foundation (Arogyabandhan Foundation) — a registered Indian NGO dedicated to community service, free health camps, food distribution, mass marriages, child welfare, and women empowerment in Bihar.",
+  keywords: [
+    "About Arogyabandhan Foundation",
+    "About Arogya Bandhan Foundation",
+    "Indian NGO Bihar",
+    "Social Welfare Trust India",
+    "Healthcare Foundation Bihar",
+  ],
+  alternates: { canonical: "/about" },
+  openGraph: {
+    title: "About Arogya Bandhan Foundation | Indian NGO Bihar",
+    description:
+      "Arogya Bandhan Foundation is a Bihar-based NGO working for free health camps, food distribution, mass marriages, child welfare, education, and rural development.",
+    url: "/about",
+    type: "website",
+    images: [
+      {
+        url: "/images/hero_healthcare.jpg",
+        width: 1200,
+        height: 630,
+        alt: "About Arogya Bandhan Foundation — NGO Bihar India",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About Arogya Bandhan Foundation | Indian NGO Bihar",
+    description:
+      "Bihar NGO working for health camps, food drives, child welfare & women empowerment.",
+    images: ["/images/hero_healthcare.jpg"],
+  },
 };
 
 export default function AboutPage() {

@@ -4,7 +4,36 @@ import CampaignCard from "@/components/CampaignCard";
 
 export const metadata = {
   title: "Active Campaigns | Arogya Bandhan Foundation",
-  description: "Support active healthcare campaigns by Arogya Bandhan Foundation. Every contribution is verified, tracked, and utilized directly on the ground.",
+  description:
+    "Support active healthcare and social welfare campaigns by Arogya Bandhan Foundation. Every contribution is verified, tracked, and directly utilized on the ground in Bihar, India.",
+  keywords: [
+    "Donate Campaign Arogya Bandhan",
+    "Healthcare Campaign Bihar",
+    "NGO Campaign India",
+    "Social Welfare Campaign Bihar",
+  ],
+  alternates: { canonical: "/campaigns" },
+  openGraph: {
+    title: "Active Campaigns | Arogya Bandhan Foundation",
+    description:
+      "Join active donation campaigns by Arogya Bandhan Foundation. Help fund healthcare, food, education, and welfare across Bihar.",
+    url: "/campaigns",
+    type: "website",
+    images: [
+      {
+        url: "/images/hero_healthcare.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Active Campaigns — Arogya Bandhan Foundation Bihar India",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Active Campaigns | Arogya Bandhan Foundation",
+    description: "Support active social welfare campaigns in Bihar, India.",
+    images: ["/images/hero_healthcare.jpg"],
+  },
 };
 
 export const dynamic = "force-dynamic";

@@ -6,7 +6,37 @@ import { ArrowRight, Calendar, User, Tag } from "lucide-react";
 
 export const metadata = {
   title: "Blog & Health Insights | Arogya Bandhan Foundation",
-  description: "Read articles and insights on rural healthcare, maternal wellness, child nutrition, and grassroots empowerment by Arogya Bandhan Foundation.",
+  description:
+    "Read articles on rural healthcare, maternal wellness, child nutrition, disease prevention, and grassroots community empowerment by Arogya Bandhan Foundation field teams.",
+  keywords: [
+    "Healthcare Blog India",
+    "Rural Health Articles Bihar",
+    "NGO Blog India",
+    "Community Health Tips Bihar",
+    "Arogya Bandhan Foundation Blog",
+  ],
+  alternates: { canonical: "/blog" },
+  openGraph: {
+    title: "Blog & Health Insights | Arogya Bandhan Foundation",
+    description:
+      "Expert insights on rural health, maternal wellness, child nutrition, and community empowerment from Arogya Bandhan Foundation.",
+    url: "/blog",
+    type: "website",
+    images: [
+      {
+        url: "/images/hero_healthcare.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Blog — Arogya Bandhan Foundation Health Insights",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Blog & Health Insights | Arogya Bandhan Foundation",
+    description: "Rural health, nutrition & community development insights from Bihar NGO.",
+    images: ["/images/hero_healthcare.jpg"],
+  },
 };
 
 export const dynamic = "force-dynamic";

@@ -4,7 +4,36 @@ import GalleryLightbox from "@/components/GalleryLightbox";
 
 export const metadata = {
   title: "Media Gallery | Arogya Bandhan Foundation",
-  description: "Browse authentic photographs of our medical camps, health awareness drives, rural clinics, and community initiatives.",
+  description:
+    "Browse authentic photographs and visuals from Arogya Bandhan Foundation's free medical camps, health awareness drives, food distribution, rural welfare programs, and community initiatives across Bihar, India.",
+  keywords: [
+    "Arogya Bandhan Foundation Photos",
+    "NGO Gallery Bihar",
+    "Health Camp Photos India",
+    "Community Welfare Photos Bihar",
+  ],
+  alternates: { canonical: "/gallery" },
+  openGraph: {
+    title: "Media Gallery | Arogya Bandhan Foundation",
+    description:
+      "Authentic photos from health camps, food drives, rural welfare, and community programs by Arogya Bandhan Foundation.",
+    url: "/gallery",
+    type: "website",
+    images: [
+      {
+        url: "/images/hero_healthcare.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Media Gallery — Arogya Bandhan Foundation Programs",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Gallery | Arogya Bandhan Foundation",
+    description: "Photos from NGO health camps, food distribution, and welfare activities in Bihar.",
+    images: ["/images/hero_healthcare.jpg"],
+  },
 };
 
 export const dynamic = "force-dynamic";

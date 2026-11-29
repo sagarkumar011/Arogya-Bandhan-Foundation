@@ -7,15 +7,45 @@ import { Calendar, User, ArrowLeft, Share2, Tag, ArrowRight } from "lucide-react
 
 export const dynamic = "force-dynamic";
 
+const SITE_URL = "https://www.arogyabandhanfoundation.co.in";
+
 export async function generateMetadata({ params }: { params: { slug: string } }) {
   try {
     const post = await prisma.blogPost.findFirst({
       where: { OR: [{ slug: params.slug }, { id: params.slug }], isPublished: true },
     });
     if (!post) return { title: "Article Not Found" };
+    const title = `${post.seoTitle || post.title} | Arogya Bandhan Foundation`;
+    const description = post.seoDescription || post.excerpt || "";
+    const imageUrl = post.coverImage || "/images/hero_healthcare.jpg";
     return {
-      title: `${post.seoTitle || post.title} | Arogya Bandhan Foundation`,
-      description: post.seoDescription || post.excerpt,
+      title,
+      description,
+      alternates: { canonical: `/blog/${params.slug}` },
+      openGraph: {
+        title,
+        description,
+        url: `/blog/${params.slug}`,
+        type: "article",
+        publishedTime: post.publishedAt?.toISOString(),
+        modifiedTime: post.updatedAt?.toISOString(),
+        authors: [post.author || "Arogya Bandhan Foundation"],
+        tags: post.tags || [],
+        images: [
+          {
+            url: imageUrl,
+            width: 1200,
+            height: 630,
+            alt: post.title,
+          },
+        ],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title,
+        description,
+        images: [imageUrl],
+      },
     };
   } catch {
     return { title: "Article | Arogya Bandhan Foundation" };

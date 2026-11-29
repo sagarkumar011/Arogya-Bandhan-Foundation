@@ -7,7 +7,38 @@ import { PROGRAM_LIST } from "@/lib/constants";
 export const metadata = {
   title: "Our Work & Social Initiatives | Arogya Bandhan Foundation",
   description:
-    "Explore the foundational social welfare programs of Arogya Bandhan Foundation: Health Camps, Food Distribution, Mass Marriage, Child Welfare, Education, Women Empowerment, and Rural Development.",
+    "Explore Arogya Bandhan Foundation's social welfare programs: free health camps, food distribution (Annadaan), mass marriages (Samuhik Vivah), child welfare, education, women empowerment, and rural development across Bihar.",
+  keywords: [
+    "Arogya Bandhan Foundation Programs",
+    "Free Health Camps Bihar",
+    "Food Distribution NGO India",
+    "Samuhik Vivah Bihar",
+    "Child Welfare Programs Bihar",
+    "Women Empowerment NGO Bihar",
+    "Rural Development Bihar NGO",
+  ],
+  alternates: { canonical: "/programs" },
+  openGraph: {
+    title: "Our Programs & Social Work | Arogya Bandhan Foundation",
+    description:
+      "Free health camps, Annadaan food drives, Samuhik Vivah, child welfare, women empowerment, and rural development programs in Bihar.",
+    url: "/programs",
+    type: "website",
+    images: [
+      {
+        url: "/images/hero_healthcare.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Arogya Bandhan Foundation Programs — Health Camps, Food Distribution, Child Welfare",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Our Programs | Arogya Bandhan Foundation",
+    description: "Health camps, food drives, women empowerment, child welfare — Bihar NGO programs.",
+    images: ["/images/hero_healthcare.jpg"],
+  },
 };
 
 export const dynamic = "force-dynamic";

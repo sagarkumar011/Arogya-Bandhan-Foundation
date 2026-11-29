@@ -4,7 +4,36 @@ import { ShieldCheck, FileText, Download, AlertCircle, CheckCircle2, Lock } from
 
 export const metadata = {
   title: "Transparency & Accountability | Arogya Bandhan Foundation",
-  description: "Review Arogya Bandhan Foundation institutional registrations, financial statements, annual impact reports, and statutory compliance status.",
+  description:
+    "Review Arogya Bandhan Foundation's official institutional registrations, trust deed, PAN acknowledgement, annual financial statements, impact reports, and statutory compliance filings.",
+  keywords: [
+    "Arogya Bandhan Foundation Transparency",
+    "NGO Annual Report Bihar",
+    "Trust Deed India NGO",
+    "80G Compliance India",
+    "NGO Financial Statements Bihar",
+  ],
+  alternates: { canonical: "/transparency" },
+  openGraph: {
+    title: "Transparency & Accountability | Arogya Bandhan Foundation",
+    description:
+      "Official trust deeds, financial statements, PAN documents, and statutory filings of Arogya Bandhan Foundation.",
+    url: "/transparency",
+    type: "website",
+    images: [
+      {
+        url: "/images/hero_healthcare.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Transparency & Accountability — Arogya Bandhan Foundation",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary",
+    title: "Transparency | Arogya Bandhan Foundation",
+    description: "Official NGO documents, financial statements, and compliance records.",
+  },
 };
 
 export const dynamic = "force-dynamic";

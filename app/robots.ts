@@ -11,7 +11,31 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
+        disallow: [
+          "/admin/",
+          "/user/",
+          "/api/",
+          "/_next/",
+          "/static/",
+        ],
+      },
+      {
+        userAgent: "Googlebot",
+        allow: "/",
         disallow: ["/admin/", "/user/", "/api/"],
+      },
+      {
+        userAgent: "Googlebot-Image",
+        allow: ["/images/", "/logo.png", "/emblem.png", "/logo-emblem.png"],
+        disallow: [],
+      },
+      {
+        userAgent: "AhrefsBot",
+        disallow: ["/"],
+      },
+      {
+        userAgent: "SemrushBot",
+        disallow: ["/"],
       },
     ],
     sitemap: `${siteUrl}/sitemap.xml`,

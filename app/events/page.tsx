@@ -4,7 +4,38 @@ import EventCard from "@/components/EventCard";
 
 export const metadata = {
   title: "Events & Health Camps | Arogya Bandhan Foundation",
-  description: "Join upcoming free health screening camps, eye checkup drives, and blood donation sessions organized by Arogya Bandhan Foundation.",
+  description:
+    "Register for upcoming free health screening camps, eye checkup drives, blood donation sessions, and community events organized by Arogya Bandhan Foundation in Bihar, India.",
+  keywords: [
+    "Free Health Camp Bihar",
+    "Health Checkup Camp Patna",
+    "Blood Donation Camp Bihar",
+    "Eye Checkup Camp India",
+    "NGO Events Bihar",
+    "Free Medical Camp India",
+  ],
+  alternates: { canonical: "/events" },
+  openGraph: {
+    title: "Events & Free Health Camps | Arogya Bandhan Foundation",
+    description:
+      "Join upcoming free health camps, eye screening drives, and blood donation sessions in Bihar. Register now.",
+    url: "/events",
+    type: "website",
+    images: [
+      {
+        url: "/images/hero_healthcare.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Free Health Camps and Events by Arogya Bandhan Foundation",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Events & Health Camps | Arogya Bandhan Foundation",
+    description: "Free health camps and community events in Bihar, India. Register now.",
+    images: ["/images/hero_healthcare.jpg"],
+  },
 };
 
 export const dynamic = "force-dynamic";
