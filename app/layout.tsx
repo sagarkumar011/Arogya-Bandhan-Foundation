@@ -11,8 +11,8 @@ const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "NGO",
   "@id": `${SITE_URL}/#organization`,
-  name: "Arogya Bandhan Foundation",
-  alternateName: ["Arogyabandhan Foundation", "ABF", "Arogya Bandhan"],
+  name: "Arogyabandhan Foundation",
+  alternateName: "Arogyabandhan",
   url: SITE_URL,
   logo: {
     "@type": "ImageObject",
@@ -22,7 +22,7 @@ const organizationJsonLd = {
   },
   image: `${SITE_URL}/images/hero_healthcare.jpg`,
   description:
-    "Arogya Bandhan Foundation is a registered Indian social welfare NGO dedicated to accessible healthcare, free medical camps, food distribution, child welfare, mass marriage, women empowerment, and rural development across Bihar, India.",
+    "Arogyabandhan Foundation is a social welfare organization in Patna, Bihar, India dedicated to accessible healthcare, free medical camps, food distribution, child welfare, mass marriage, women empowerment, and rural development.",
   foundingDate: "2026",
   foundingLocation: {
     "@type": "Place",
@@ -58,12 +58,8 @@ const organizationJsonLd = {
     "https://x.com/arogyabandhan",
   ],
   areaServed: {
-    "@type": "State",
-    name: "Bihar",
-    containedInPlace: {
-      "@type": "Country",
-      name: "India",
-    },
+    "@type": "Place",
+    name: "Patna, Bihar, India",
   },
   knowsAbout: [
     "Healthcare",
@@ -73,7 +69,6 @@ const organizationJsonLd = {
     "Food Distribution",
     "Community Development",
   ],
-  nonprofitStatus: "Nonprofit501c3",
 };
 
 const websiteJsonLd = {
@@ -81,9 +76,10 @@ const websiteJsonLd = {
   "@type": "WebSite",
   "@id": `${SITE_URL}/#website`,
   url: SITE_URL,
-  name: "Arogya Bandhan Foundation",
+  name: "Arogyabandhan Foundation",
+  alternateName: "Arogyabandhan",
   description:
-    "Official website of Arogya Bandhan Foundation — an Indian NGO working for health, education, and social welfare.",
+    "Official website of Arogyabandhan Foundation — a social welfare organization in Patna, Bihar, India working for health, education, and community welfare.",
   publisher: { "@id": `${SITE_URL}/#organization` },
   potentialAction: {
     "@type": "SearchAction",
@@ -111,16 +107,16 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Arogya Bandhan Foundation | Healthy People | Stronger Communities",
-    template: "%s | Arogya Bandhan Foundation",
+    default: "Arogyabandhan Foundation | Healthy People | Stronger Communities",
+    template: "%s | Arogyabandhan Foundation",
   },
   description:
-    "Arogya Bandhan Foundation (Arogyabandhan Foundation) is a registered Indian NGO dedicated to free healthcare camps, food distribution, child welfare, women empowerment, and rural development in Bihar.",
+    "Arogyabandhan Foundation is a social welfare organization in Patna, Bihar, India dedicated to free healthcare camps, food distribution, child welfare, women empowerment, and rural development.",
   keywords: [
     "Arogyabandhan Foundation",
+    "Arogyabandhan",
     "Arogya Bandhan Foundation",
-    "Arogya Bandhan",
-    "NGO Bihar India",
+    "NGO Patna Bihar",
     "Healthcare NGO India",
     "Free Medical Camps Bihar",
     "Rural Health Camps India",
@@ -133,9 +129,9 @@ export const metadata: Metadata = {
     "Donate NGO India",
     "Healthy People Stronger Communities",
   ],
-  authors: [{ name: "Arogya Bandhan Foundation", url: siteUrl }],
-  creator: "Arogya Bandhan Foundation",
-  publisher: "Arogya Bandhan Foundation",
+  authors: [{ name: "Arogyabandhan Foundation", url: siteUrl }],
+  creator: "Arogyabandhan Foundation",
+  publisher: "Arogyabandhan Foundation",
   robots: {
     index: true,
     follow: true,
@@ -148,20 +144,20 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "/",
+    canonical: "https://www.arogyabandhanfoundation.co.in/",
   },
   openGraph: {
-    title: "Arogya Bandhan Foundation | Healthy People | Stronger Communities",
+    title: "Arogyabandhan Foundation | Healthy People | Stronger Communities",
     description:
-      "Empowering underserved communities through accessible healthcare, free medical camps, food distribution, child welfare, women empowerment and rural development across India.",
-    url: siteUrl,
-    siteName: "Arogya Bandhan Foundation",
+      "Arogyabandhan Foundation empowers underserved communities in Patna, Bihar, India through accessible healthcare, free medical camps, food distribution, child welfare, women empowerment, and rural development.",
+    url: "https://www.arogyabandhanfoundation.co.in/",
+    siteName: "Arogyabandhan Foundation",
     images: [
       {
         url: "/images/hero_healthcare.jpg",
         width: 1200,
         height: 630,
-        alt: "Arogya Bandhan Foundation — Free Healthcare Camps and Community Welfare in Bihar, India",
+        alt: "Arogyabandhan Foundation — Free Healthcare Camps and Community Welfare in Patna, Bihar, India",
         type: "image/jpeg",
       },
     ],
@@ -173,13 +169,13 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@arogyabandhan",
     creator: "@arogyabandhan",
-    title: "Arogya Bandhan Foundation | Healthy People | Stronger Communities",
+    title: "Arogyabandhan Foundation | Healthy People | Stronger Communities",
     description:
-      "Free healthcare, food distribution, women empowerment & rural welfare NGO in Bihar, India.",
+      "Arogyabandhan Foundation — free healthcare, food distribution, women empowerment & rural welfare NGO in Patna, Bihar, India.",
     images: [
       {
         url: "/images/hero_healthcare.jpg",
-        alt: "Arogya Bandhan Foundation Healthcare Mission",
+        alt: "Arogyabandhan Foundation Healthcare Mission",
         width: 1200,
         height: 630,
       },

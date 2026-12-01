@@ -43,14 +43,12 @@ export const metadata: Metadata = {
 const donateJsonLd = {
   "@context": "https://schema.org",
   "@type": "DonateAction",
-  name: "Donate to Arogya Bandhan Foundation",
+  name: "Donate to Arogyabandhan Foundation",
   description:
-    "Support free healthcare, food distribution, and social welfare programs in Bihar, India.",
+    "Support free healthcare, food distribution, and social welfare programs in Patna, Bihar, India.",
   url: "https://www.arogyabandhanfoundation.co.in/donate",
   recipient: {
-    "@type": "NGO",
-    name: "Arogya Bandhan Foundation",
-    url: "https://www.arogyabandhanfoundation.co.in",
+    "@id": "https://www.arogyabandhanfoundation.co.in/#organization",
   },
 };
 

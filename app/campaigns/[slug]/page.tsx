@@ -15,9 +15,9 @@ export async function generateMetadata({ params }: { params: { slug: string } })
       where: { OR: [{ slug: params.slug }, { id: params.slug }] },
     });
     if (!campaign) return { title: "Campaign Not Found" };
-    const title = `${campaign.title} | Arogya Bandhan Foundation`;
-    const description = campaign.description || "Support this campaign by Arogya Bandhan Foundation.";
-    const imageUrl = campaign.coverImage || "/images/hero_healthcare.jpg";
+    const title = `${campaign.title} | Arogyabandhan Foundation`;
+    const description = campaign.description || "Support this campaign by Arogyabandhan Foundation.";
+    const imageUrl = campaign.imageUrl || "/images/hero_healthcare.jpg";
     return {
       title,
       description,

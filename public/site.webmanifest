@@ -1,7 +1,7 @@
 {
-  "name": "Arogya Bandhan Foundation",
+  "name": "Arogyabandhan Foundation",
   "short_name": "ABF",
-  "description": "Arogya Bandhan Foundation — Free Healthcare, Food Distribution, Child Welfare & Rural Development NGO in Bihar, India.",
+  "description": "Arogyabandhan Foundation — Free Healthcare, Food Distribution, Child Welfare & Rural Development NGO in Patna, Bihar, India.",
   "start_url": "/",
   "display": "standalone",
   "orientation": "portrait",
@@ -40,3 +40,4 @@
     }
   ]
 }
+

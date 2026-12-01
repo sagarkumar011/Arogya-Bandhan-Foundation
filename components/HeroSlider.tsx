@@ -24,10 +24,10 @@ const SLIDES: Slide[] = [
   {
     id: 1,
     tag: "COMMUNITY SERVICE & SOCIAL WELFARE",
-    heading: "Serving Humanity,",
-    highlight: "Strengthening Communities",
+    heading: "Arogyabandhan Foundation:",
+    highlight: "Serving Humanity, Strengthening Communities",
     description:
-      "Arogya Bandhan Foundation is dedicated to holistic social welfare, food security, education, women empowerment, mass marriage support, and community health camps across India.",
+      "Arogyabandhan Foundation is dedicated to holistic social welfare, food security, education, women empowerment, mass marriage support, and community health camps across Patna, Bihar, India.",
     image: "https://images.unsplash.com/photo-1542810634-71277d95dcbb?q=80&w=1920&auto=format&fit=crop",
     ctaText: "DONATE NOW",
     ctaLink: "/donate",

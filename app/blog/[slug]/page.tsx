@@ -15,9 +15,9 @@ export async function generateMetadata({ params }: { params: { slug: string } })
       where: { OR: [{ slug: params.slug }, { id: params.slug }], isPublished: true },
     });
     if (!post) return { title: "Article Not Found" };
-    const title = `${post.seoTitle || post.title} | Arogya Bandhan Foundation`;
+    const title = `${post.seoTitle || post.title} | Arogyabandhan Foundation`;
     const description = post.seoDescription || post.excerpt || "";
-    const imageUrl = post.coverImage || "/images/hero_healthcare.jpg";
+    const imageUrl = post.featuredImage || "/images/hero_healthcare.jpg";
     return {
       title,
       description,
@@ -29,8 +29,8 @@ export async function generateMetadata({ params }: { params: { slug: string } })
         type: "article",
         publishedTime: post.publishedAt?.toISOString(),
         modifiedTime: post.updatedAt?.toISOString(),
-        authors: [post.author || "Arogya Bandhan Foundation"],
-        tags: post.tags || [],
+        authors: [post.authorName || "Arogyabandhan Foundation"],
+        tags: post.tags ? post.tags.split(",").map((t) => t.trim()).filter(Boolean) : [],
         images: [
           {
             url: imageUrl,

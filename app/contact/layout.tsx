@@ -40,24 +40,12 @@ export const metadata: Metadata = {
 const contactJsonLd = {
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  name: "Contact Arogya Bandhan Foundation",
+  name: "Contact Arogyabandhan Foundation",
   url: "https://www.arogyabandhanfoundation.co.in/contact",
   description:
-    "Contact page for Arogya Bandhan Foundation — reach us for donations, volunteering, health camps, and partnerships.",
+    "Contact page for Arogyabandhan Foundation — reach us in Patna, Bihar, India for donations, volunteering, health camps, and partnerships.",
   mainEntity: {
-    "@type": "NGO",
-    name: "Arogya Bandhan Foundation",
-    telephone: "+91-75449-90585",
-    email: "aarogyabandhanfoundation@gmail.com",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "VILL- DAHIBHATTA, TOLA- DAHIBHATTA, PANCH- NISIAWAN, BLOCK- MASAURHI",
-      addressLocality: "Patna",
-      addressRegion: "Bihar",
-      postalCode: "801105",
-      addressCountry: "IN",
-    },
-    openingHours: "Mo-Sa 09:00-18:00",
+    "@id": "https://www.arogyabandhanfoundation.co.in/#organization",
   },
 };
 
